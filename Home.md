@@ -1,3 +1,5 @@
-En este repositorio se encuentra el proyecto fin de grado de Alfonso Barragán Carmona que consiste en una solución modular para la clasificación de eventos relevantes de la marcha y la evaluación de su simetría de forma automática.
+En este repositorio se encuentra el proyecto fin de grado de Alfonso Barragán Carmona que consiste en una solución modular para la clasificación de eventos relevantes de la marcha y la evaluación de su simetría de forma automática. A continuación se muestra el diagrama que rigue el conjunto de modulos del proyecto.
 
 ![](https://github.com/AlfonsoBarragan/Clasificacion-de-las-fases-de-la-marcha/blob/master/src/modulo_demarcaci%C3%B3n_autom%C3%A1tica_de_eventos_de_la_marcha/Graphics/diagrama_proyecto.png)
+
+Este proyecto se concibe tal que era requerido un apartado de etiquetado manual, para posteriormente mediante esto y el tratamiento adecuado de los datos ser capaces de identificar los eventos relevantes del ciclo de la marcha. Una vez que se cuente con esas capacidades de demarcación, se procedería a identificar las zancadas para poder evaluar automáticamente la simetría de los sujetos a estudio.
